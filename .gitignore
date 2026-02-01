@@ -1,0 +1,22 @@
+# --- Java & Build ---
+target/
+*.class
+*.jar
+*.war
+
+# --- IDE Configs (Heavy & Personal) ---
+.idea/
+*.iml
+.vscode/
+.settings/
+bin/
+.classpath
+.project
+
+# --- OS Junk ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+logs/
